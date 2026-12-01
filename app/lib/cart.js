@@ -46,8 +46,8 @@ export function CartProvider({ children }) {
     <CartContext.Provider value={value}>
       {children}
       {toast && (
-        <div role="status" className="fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 rounded-full border border-orange-500/40 bg-zinc-900/95 px-5 py-3 text-sm font-medium text-white shadow-2xl shadow-orange-500/20 backdrop-blur">
-          ✓ {toast}
+        <div role="status" className="fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 border border-white/15 bg-zinc-900 px-5 py-3 text-xs uppercase tracking-[0.18em] text-zinc-100">
+          {toast}
         </div>
       )}
     </CartContext.Provider>

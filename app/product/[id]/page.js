@@ -27,10 +27,10 @@ export default async function ProductPage({ params }) {
           <img src={product.image} alt={product.name} className="aspect-square h-full w-full object-cover" />
         </div>
         <div className="flex flex-col justify-center">
-          {product.category && <p className="text-sm font-semibold uppercase tracking-widest text-orange-500">{product.category}</p>}
-          <h1 className="mt-3 text-4xl font-extrabold tracking-tight">{product.name}</h1>
+          {product.category && <p className="label">{product.category}</p>}
+          <h1 className="mt-3 text-4xl font-light tracking-tight">{product.name}</h1>
           <p className="mt-4 text-lg text-zinc-400">{product.description}</p>
-          <p className="mt-8 text-4xl font-bold">{product.price} ₼</p>
+          <p className="mt-8 text-4xl font-light">{product.price} ₼</p>
           <ul className="mt-6 space-y-2 text-sm text-zinc-400">
             <li>✓ 12 ay rəsmi zəmanət</li>
             <li>✓ 300 ₼-dan yuxarı sifarişlərə pulsuz çatdırılma</li>
@@ -46,7 +46,7 @@ export default async function ProductPage({ params }) {
 
       {related.length > 0 && (
         <section className="mt-20">
-          <h2 className="mb-6 text-2xl font-bold">Bunlar da maraqlı ola bilər</h2>
+          <h2 className="mb-8 text-3xl font-light">Bunlar da maraqlı ola bilər</h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {related.map((p) => <ProductCard key={p._id} product={p} />)}
           </div>

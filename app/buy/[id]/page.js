@@ -18,7 +18,7 @@ export default async function BuyPage({ params }) {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12">
       <Link href={`/product/${product._id}`} className="text-sm text-zinc-400 hover:text-white">← Məhsula qayıt</Link>
-      <h1 className="mt-4 text-3xl font-bold">Sifarişi tamamla</h1>
+      <h1 className="mt-4 text-3xl font-light">Sifarişi tamamla</h1>
       <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.3fr]">
         <div className="h-fit rounded-2xl border border-white/10 bg-zinc-900 p-5">
           {/* eslint-disable-next-line @next/next/no-img-element */}

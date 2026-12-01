@@ -11,8 +11,8 @@ const items = [
 export default function About() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-20">
-      <p className="text-sm font-semibold uppercase tracking-widest text-orange-500">Haqqımızda</p>
-      <h1 className="mt-4 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">Texnologiyanı hər kəs üçün əlçatan edirik.</h1>
+      <p className="label">Haqqımızda</p>
+      <h1 className="mt-4 max-w-3xl text-4xl font-light tracking-tight sm:text-5xl">Texnologiyanı hər kəs üçün əlçatan edirik.</h1>
       <p className="mt-5 max-w-2xl text-lg text-zinc-400">TechHub Bakıda yerləşən onlayn texnologiya mağazasıdır. Məqsədimiz ən son cihazları sərfəli qiymətə və etibarlı xidmətlə təqdim etməkdir.</p>
       <div className="mt-12 grid gap-6 md:grid-cols-3">
         {items.map(([title, text]) => (

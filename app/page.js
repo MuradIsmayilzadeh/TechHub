@@ -31,34 +31,46 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute -top-40 right-0 h-96 w-96 rounded-full bg-orange-500/20 blur-3xl" />
-        <div className="mx-auto max-w-6xl px-4 py-20 sm:py-28">
-          <p className="text-sm font-semibold uppercase tracking-widest text-orange-500">Yeni kolleksiya</p>
-          <h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">
-            Ən son texnologiya, <span className="text-orange-500">ən yaxşı qiymətə</span>.
-          </h1>
-          <p className="mt-5 max-w-xl text-lg text-zinc-400">Telefon, noutbuk, qulaqlıq və aksesuarlar. Rəsmi zəmanət və 300 ₼-dan yuxarı sifarişlərə pulsuz çatdırılma.</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#products" className="btn-primary">Məhsullara bax</a>
-            <Link href="/contact" className="btn-ghost">Bizimlə əlaqə</Link>
+      <section className="border-b border-white/10">
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:py-24 lg:grid-cols-[1.05fr_1fr]">
+          <div>
+            <p className="label">Yeni kolleksiya · 2026</p>
+            <h1 className="mt-6 text-5xl font-light leading-[1.02] tracking-tight sm:text-7xl">
+              Texnologiya,<br /><span className="font-serif italic text-orange-400">diqqətlə seçilmiş.</span>
+            </h1>
+            <p className="mt-6 max-w-md text-lg font-light text-zinc-400">Telefon, noutbuk, qulaqlıq və aksesuarlar. Rəsmi zəmanət və 300 ₼-dan yuxarı sifarişlərə pulsuz çatdırılma.</p>
+            <div className="mt-10 flex flex-wrap gap-3">
+              <a href="#products" className="btn-primary">Kolleksiyaya bax</a>
+              <Link href="/contact" className="btn-ghost">Məsləhət al</Link>
+            </div>
           </div>
-          <div className="mt-14 grid max-w-2xl grid-cols-3 gap-6 text-sm text-zinc-400">
-            <div><strong className="block text-2xl text-white">24 saat</strong>Çatdırılma</div>
-            <div><strong className="block text-2xl text-white">12 ay</strong>Rəsmi zəmanət</div>
-            <div><strong className="block text-2xl text-white">0%</strong>Hissə-hissə ödəniş</div>
+          <div className="relative">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=1400&q=80" alt="AirPods Pro 2" className="aspect-[4/5] w-full object-cover sm:aspect-[5/4]" />
+            <p className="mt-3 text-xs uppercase tracking-[0.25em] text-zinc-500">AirPods Pro 2 — 549 ₼</p>
           </div>
+        </div>
+        <div className="mx-auto grid max-w-6xl grid-cols-3 border-t border-white/10 px-4 text-sm text-zinc-400">
+          {[["24 saat", "Bakıda çatdırılma"], ["12 ay", "Rəsmi zəmanət"], ["0%", "Hissə-hissə ödəniş"]].map(([v, l], i) => (
+            <div key={l} className={`py-8 ${i ? "border-l border-white/10 pl-6" : ""}`}>
+              <strong className="block font-serif text-3xl font-normal text-white">{v}</strong>
+              <span className="mt-1 block text-xs uppercase tracking-[0.2em]">{l}</span>
+            </div>
+          ))}
         </div>
       </section>
 
-      <section id="products" className="mx-auto max-w-6xl scroll-mt-20 px-4 pb-24">
-        <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <h2 className="text-3xl font-bold">Məhsullar</h2>
+      <section id="products" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-24">
+        <div className="mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="label">Kataloq</p>
+            <h2 className="mt-4 text-4xl font-light tracking-tight">Məhsullar</h2>
+          </div>
           <input className="field sm:max-w-xs" placeholder="Məhsul axtar..." value={query} onChange={(e) => setQuery(e.target.value)} />
         </div>
         <div className="mb-8 flex flex-wrap gap-2">
           {categories.map((c) => (
-            <button key={c} onClick={() => setCategory(c)} className={`rounded-full px-4 py-2 text-sm transition ${category === c ? "bg-orange-500 text-white" : "border border-white/10 text-zinc-300 hover:bg-white/5"}`}>
+            <button key={c} onClick={() => setCategory(c)} className={`border-b px-1 py-2 text-xs uppercase tracking-[0.18em] transition mr-5 ${category === c ? "border-orange-400 text-white" : "border-transparent text-zinc-500 hover:text-zinc-200"}`}>
               {c}
             </button>
           ))}

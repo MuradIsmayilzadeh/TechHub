@@ -24,8 +24,8 @@ export default function CartPage() {
     return (
       <div className="mx-auto max-w-2xl px-4 py-20">
         <div className="rounded-3xl border border-orange-500/40 bg-orange-500/10 p-10 text-center">
-          <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-orange-500 text-3xl text-white shadow-lg shadow-orange-500/40">✓</div>
-          <h1 className="mt-6 text-3xl font-bold">Sifariş qəbul edildi!</h1>
+          <div className="mx-auto grid h-16 w-16 place-items-center rounded-full border border-orange-300 text-2xl text-orange-300">✓</div>
+          <h1 className="mt-6 text-3xl font-light">Sifariş qəbul edildi!</h1>
           <p className="mt-3 text-zinc-300">Sifariş nömrəniz: <b className="font-mono text-white">{order.number}</b></p>
           <p className="mt-1 text-zinc-400">{order.count} məhsul · {order.total} ₼. Operatorumuz qısa zamanda {order.phone} nömrəsi ilə əlaqə saxlayacaq.</p>
           <Link href="/" className="btn-primary mt-8">Alış-verişə davam et</Link>
@@ -37,8 +37,8 @@ export default function CartPage() {
   if (items.length === 0) {
     return (
       <div className="mx-auto max-w-2xl px-4 py-24 text-center">
-        <div className="mx-auto grid h-20 w-20 place-items-center rounded-full border border-white/10 bg-zinc-900 text-3xl">🛒</div>
-        <h1 className="mt-6 text-3xl font-bold">Səbətiniz boşdur</h1>
+        <p className="font-serif text-7xl italic text-orange-300">0</p>
+        <h1 className="mt-6 text-3xl font-light">Səbətiniz boşdur</h1>
         <p className="mt-2 text-zinc-400">Bəyəndiyiniz məhsulları səbətə əlavə edin.</p>
         <Link href="/#products" className="btn-primary mt-8">Məhsullara bax</Link>
       </div>
@@ -58,7 +58,7 @@ export default function CartPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h1 className="text-3xl font-bold">Səbət <span className="text-zinc-500">({count})</span></h1>
+        <h1 className="text-3xl font-light">Səbət <span className="text-zinc-500">({count})</span></h1>
         <button type="button" onClick={() => window.confirm("Səbət təmizlənsin?") && clear()} className="text-sm text-zinc-400 hover:text-red-400">Səbəti təmizlə</button>
       </div>
 
