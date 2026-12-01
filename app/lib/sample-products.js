@@ -1,6 +1,6 @@
 // Plain data module: safe to import from client components.
 export const sampleProducts = [
-  { _id: "iphone-15-pro", name: "iPhone 15 Pro", price: 2499, category: "Telefon", image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800&q=70", description: "Titan korpus, A17 Pro çipi və 48 MP əsas kamera ilə ən güclü iPhone." },
+  { _id: "iphone-15-pro", name: "iPhone 15 Pro", price: 2499, category: "Telefon", image: "https://images.unsplash.com/photo-1695822822491-d92cee704368?w=800&q=70", description: "Titan korpus, A17 Pro çipi və 48 MP əsas kamera ilə ən güclü iPhone." },
   { _id: "macbook-air-m3", name: "MacBook Air M3", price: 2799, category: "Noutbuk", image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=70", description: "18 saata qədər batareya, sakit fansız dizayn və parlaq Liquid Retina ekran." },
   { _id: "airpods-pro-2", name: "AirPods Pro 2", price: 549, category: "Qulaqlıq", image: "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&q=70", description: "Aktiv səs-küy ləğvi, şəffaf rejim və fərdi məkan audio." },
   { _id: "galaxy-s24", name: "Samsung Galaxy S24", price: 1899, category: "Telefon", image: "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800&q=70", description: "Galaxy AI funksiyaları, 120 Hz Dynamic AMOLED ekran və kompakt korpus." },
