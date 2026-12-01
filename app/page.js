@@ -38,7 +38,7 @@ export default function Home() {
           <h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">
             Ən son texnologiya, <span className="text-orange-500">ən yaxşı qiymətə</span>.
           </h1>
-          <p className="mt-5 max-w-xl text-lg text-zinc-400">Telefon, noutbuk, qulaqlıq və aksesuarlar. Rəsmi zəmanət və Bakı daxili pulsuz çatdırılma.</p>
+          <p className="mt-5 max-w-xl text-lg text-zinc-400">Telefon, noutbuk, qulaqlıq və aksesuarlar. Rəsmi zəmanət və 300 ₼-dan yuxarı sifarişlərə pulsuz çatdırılma.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#products" className="btn-primary">Məhsullara bax</a>
             <Link href="/contact" className="btn-ghost">Bizimlə əlaqə</Link>

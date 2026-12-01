@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AddToCart } from "./CartButton";
 
 export default function ProductCard({ product }) {
   return (
@@ -15,7 +16,10 @@ export default function ProductCard({ product }) {
         <p className="mt-1 line-clamp-2 flex-1 text-sm text-zinc-400">{product.description}</p>
         <div className="mt-5 flex items-center justify-between">
           <span className="text-xl font-bold text-white">{product.price} ₼</span>
-          <Link href={`/buy/${product._id}`} className="rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-400">Sifariş et</Link>
+          <div className="flex items-center gap-2">
+            <Link href={`/buy/${product._id}`} className="rounded-full border border-white/15 px-4 py-2 text-sm font-semibold text-zinc-200 transition hover:border-orange-500/60 hover:text-white">Al</Link>
+            <AddToCart product={product} />
+          </div>
         </div>
       </div>
     </div>

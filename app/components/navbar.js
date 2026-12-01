@@ -1,8 +1,9 @@
 import Link from "next/link";
+import { CartLink } from "./CartButton";
 
 const navLinks = [
   { text: "Məhsullar", href: "/#products" },
-  { text: "Haqqımızda", href: "/about" },
+  { text: "Haqqımızda", href: "/about", hideSm: true },
   { text: "Əlaqə", href: "/contact" },
 ];
 
@@ -15,10 +16,11 @@ export default function Navbar() {
         </Link>
         <nav className="flex items-center gap-1 sm:gap-2">
           {navLinks.map((link) => (
-            <Link key={link.href} href={link.href} className="rounded-full px-3 py-2 text-sm text-zinc-300 transition hover:bg-white/5 hover:text-white">
+            <Link key={link.href} href={link.href} className={`rounded-full px-3 py-2 text-sm text-zinc-300 transition hover:bg-white/5 hover:text-white ${link.hideSm ? "hidden sm:inline-block" : ""}`}>
               {link.text}
             </Link>
           ))}
+          <CartLink />
         </nav>
       </div>
     </header>
