@@ -11,6 +11,6 @@ const nextConfig = pagesBasePath
       images: { unoptimized: true },
       env: { NEXT_PUBLIC_STATIC_EXPORT: '1' },
     }
-  : {}
+  : { env: { NEXT_PUBLIC_STATIC_EXPORT: '0' } } // always defined: the browser never reads an undefined process.env
 
 module.exports = nextConfig

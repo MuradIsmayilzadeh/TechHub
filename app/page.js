@@ -12,7 +12,7 @@ export default function Home() {
 
   useEffect(() => {
     // Static builds (GitHub Pages) have no API: show the built-in catalogue.
-    if (process.env.NEXT_PUBLIC_STATIC_EXPORT) {
+    if (process.env.NEXT_PUBLIC_STATIC_EXPORT === "1") {
       setProducts(sampleProducts);
       setLoading(false);
       return;
